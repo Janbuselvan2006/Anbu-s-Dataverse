@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ANBU'S DATAVERSE - Official Portfolio of Anbuselvan J. Junior Data Analyst at I-Net Secure Labs, B.Tech MIT Chennai, GDG BuildSprint 2026 Runner-Up. React, SQL, Power BI, Firebase." />
+  <meta name="keywords" content="Anbuselvan J, Data Analyst, I-Net Secure Labs, MIT Chennai, GDG BuildSprint, React, SQL, Power BI, Firebase, Chennai" />
+  <meta name="author" content="Anbuselvan J" />
+  <title>STUDIO ● DATAVERSE | Anbuselvan J - Junior Data Analyst</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a0a0a'/><circle cx='50' cy='50' r='28' fill='%23ff2414'/><text x='50' y='58' font-size='24' font-weight='900' font-family='sans-serif' text-anchor='middle' fill='%23ffffff'>AJ</text></svg>" />
+
+  <!-- Google Fonts: Syne, Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="studio-theme" data-accent="red">
+  <!-- Subtle Background Grid -->
+  <div class="studio-grid-overlay"></div>
+
+  <!-- Studio Main Application Wrapper -->
+  <div class="app-container">
+    
+    <!-- Top Navigation Bar -->
+    <header class="studio-navbar">
+      <div class="nav-container">
+        <!-- Logo -->
+        <a href="#home" class="brand-mark">
+          STUDIO <span class="brand-dot"></span> <span class="brand-sub">DATAVERSE</span>
+        </a>
+
+        <!-- Menu Links -->
+        <nav>
+          <ul class="nav-menu" id="primary-nav-menu">
+            <li><a href="#home" class="nav-item-link active">HOME</a></li>
+            <li><a href="#experience" class="nav-item-link">EXPERIENCE</a></li>
+            <li><a href="#work" class="nav-item-link">WORK</a></li>
+            <li><a href="#skills" class="nav-item-link">SKILLS</a></li>
+            <li><a href="#sql-lab" class="nav-item-link">SQL LAB</a></li>
+            <li><a href="#about" class="nav-item-link">ABOUT</a></li>
+            <li><a href="#achievements" class="nav-item-link">HONORS</a></li>
+            <li><a href="#contact" class="nav-item-link">CONTACT</a></li>
+          </ul>
+        </nav>
+
+        <!-- Right Action Items -->
+        <div class="nav-right-actions">
+          <!-- Palette / Theme Switcher -->
+          <div class="palette-switcher" title="Switch Theme Palette">
+            <button class="palette-btn btn-pal-red active" data-color="red" aria-label="Vermillion Theme" title="Studio Vermillion"></button>
+            <button class="palette-btn btn-pal-cyan" data-color="cyan" aria-label="Cyan Theme" title="Cyan Dataverse"></button>
+            <button class="palette-btn btn-pal-purple" data-color="purple" aria-label="Purple Theme" title="Neon Purple"></button>
+            <button class="palette-btn btn-pal-dark" id="theme-dark-toggle" aria-label="Toggle Dark Mode" title="Toggle Dark/Light Mode">
+              <svg class="dark-icon-sun" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+              <svg class="dark-icon-moon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            </button>
+          </div>
+
+          <!-- Command Palette Trigger Button (SPL FEATURE) -->
+          <button class="icon-btn-cmd" id="btn-trigger-cmd" aria-label="Open Command Palette" title="Command Palette (Ctrl + K)">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <polyline points="4 17 10 11 4 5"></polyline>
+              <line x1="12" y1="19" x2="20" y2="19"></line>
+            </svg>
+            <span class="cmd-shortcut-badge">⌘K</span>
+          </button>
+
+          <!-- Bold Black Pill CTA -->
+          <a href="#contact" class="btn-studio-black">
+            CONNECT WITH ANBU
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+
+          <!-- Mobile Toggle -->
+          <button class="studio-mobile-toggle" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+            <svg class="hamburger-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+            <svg class="close-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="display:none;">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- LIVE TELEMETRY MARQUEE TICKER (SPL FEATURE) -->
+    <div class="telemetry-ticker-bar" aria-hidden="true">
+      <div class="ticker-track">
+        <span class="ticker-item"><span class="ticker-dot"></span>ROLE: JUNIOR DATA ANALYST @ I-NET SECURE LABS</span>
+        <span class="ticker-sep">/</span>
+        <span class="ticker-item">🏆 GDG BUILDSPRINT 2026 RUNNER-UP</span>
+        <span class="ticker-sep">/</span>
+        <span class="ticker-item">🎓 MIT CHENNAI B.TECH</span>
+        <span class="ticker-sep">/</span>
+        <span class="ticker-item">⚡ PAYTM BUILD FOR INDIA HACKATHON FINALIST</span>
+        <span class="ticker-sep">/</span>
+        <span class="ticker-item">🤖 ANTHROPIC CLAUDE CERTIFIED</span>
+        <span class="ticker-sep">/</span>
+        <span class="ticker-item">📊 SQL & POWER BI PIPELINES</span>
+        <span class="ticker-sep">/</span>
+        <span class="ticker-item">🔥 REACT & FIREBASE FULL-STACK</span>
+        <span class="ticker-sep">/</span>
+        <span class="ticker-item"><span class="ticker-dot"></span>ROLE: JUNIOR DATA ANALYST @ I-NET SECURE LABS</span>
+        <span class="ticker-sep">/</span>
+        <span class="ticker-item">🏆 GDG BUILDSPRINT 2026 RUNNER-UP</span>
+        <span class="ticker-sep">/</span>
+        <span class="ticker-item">🎓 MIT CHENNAI B.TECH</span>
+        <span class="ticker-sep">/</span>
+        <span class="ticker-item">⚡ PAYTM BUILD FOR INDIA HACKATHON FINALIST</span>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+      <!-- ===================================================================
+           1. HERO SECTION (WITH ANBU'S PHOTO & LINKEDIN PROFILE METRICS)
+           =================================================================== -->
+      <section id="home" class="studio-hero-section">
+        <div class="studio-content-wrap">
+          <div class="hero-editorial-grid">
+            
+            <!-- Left Column: Giant Typography & Real Background -->
+            <div class="hero-col-left">
+              <span class="hero-sup-label">JUNIOR DATA ANALYST • MIT CHENNAI</span>
+              
+              <h1 class="hero-massive-headline">
+                <span class="headline-line-1">IDEAS</span>
+                <span class="headline-line-2">MOVE</span>
+                <span class="headline-line-3 text-accent">PEOPLE</span>
+              </h1>
+
+              <p class="hero-sub-p">
+                I am <strong>Anbuselvan J</strong> — Junior Data Analyst at <em>I-NET SECURE LABS</em> and B.Tech student at <em>MIT Chennai</em>. Specializing in SQL, Power BI, React, and building innovative, real-world analytical software solutions.
+              </p>
+
+              <div class="hero-cta-duo">
+                <a href="#experience" class="btn-hero-primary">
+                  EXPLORE EXPERIENCE
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+                
+                <button class="btn-hero-play" id="btn-hero-detective">
+                  <div class="play-icon-circle">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                      <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                    </svg>
+                  </div>
+                  <span>PLAY DETECTIVE LAB</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Center Column: Visual Graphic Collage with ANBU'S REAL PHOTO -->
+            <div class="hero-col-center">
+              <!-- Big Bold Solid Red Circle -->
+              <div class="hero-geom-circle"></div>
+
+              <!-- Angled Red Polygon on Bottom Right -->
+              <div class="hero-geom-polygon"></div>
+
+              <!-- Anbuselvan J's Real Photo Frame with 3D Tilt -->
+              <div class="hero-portrait-frame interactive-tilt-card" data-tilt="true">
+                <img src="anbu.jpg" alt="Anbuselvan J - Junior Data Analyst" class="hero-portrait-img" id="anbu-hero-photo" />
+                <div class="card-spotlight"></div>
+              </div>
+
+              <!-- Floating Typography 1: Top-Left -->
+              <div class="badge-floating-top-left">
+                REACT<br />
+                SQL • BI<br />
+                FIREBASE<br />
+                ANALYTICS
+              </div>
+
+              <!-- Floating Typography 2: Bottom-Left -->
+              <div class="badge-floating-bottom-center">
+                SKILLS OVER<br />
+                BRANCH.<br />
+                REAL WORLD<br />
+                IMPACT.
+              </div>
+
+              <!-- Floating Typography 3: Top-Right (Red Asterisk + LinkedIn Certs) -->
+              <div class="hero-starburst-wrap">
+                <span class="starburst-icon">✶</span>
+                <p class="starburst-desc">
+                  GDG RUNNER-UP<br />
+                  PAYTM HACKATHON<br />
+                  CLAUDE CODE<br />
+                  MIT CHENNAI<br />
+                  AND MORE
+                </p>
+              </div>
+
+              <!-- Red Hand-Drawn Scribble Vector Accent -->
+              <svg class="hero-scribble-vector" viewBox="0 0 100 40" fill="none">
+                <path d="M5 25 Q25 5 45 28 T85 10 T95 20" stroke="#0a0a0a" stroke-width="3" stroke-linecap="round" />
+              </svg>
+            </div>
+
+            <!-- Right Column: Architectural Showcase & Anbu's Real Stats -->
+            <div class="hero-col-right">
+              <!-- Top Architectural Card // 01 -->
+              <div class="hero-arch-card interactive-tilt-card" data-tilt="true">
+                <div class="arch-card-header">// 01 • MIT CHENNAI</div>
+                <div class="arch-card-preview">
+                  <svg viewBox="0 0 300 200" class="arch-img" style="width:100%;height:100%;background:#d5d5d8;">
+                    <rect width="300" height="200" fill="#e2e2e5" />
+                    <rect x="25" y="30" width="85" height="170" fill="#222222" />
+                    <rect x="130" y="65" width="90" height="135" fill="#555555" />
+                    <rect x="235" y="20" width="65" height="180" fill="#111111" />
+                    <line x1="0" y1="165" x2="300" y2="120" stroke="#ffffff" stroke-width="4" />
+                    <line x1="50" y1="0" x2="190" y2="200" stroke="#0a0a0a" stroke-width="2" />
+                  </svg>
+                  <div class="arch-red-block"></div>
+                </div>
+                <p class="arch-card-caption">
+                  MADRAS INSTITUTE OF TECHNOLOGY • B.TECH
+                </p>
+                <div class="card-spotlight"></div>
+              </div>
+
+              <!-- Bottom Stats Row (Real Metrics from LinkedIn Resume) -->
+              <div class="hero-stats-row">
+                <div class="stats-barcode">|||||||||</div>
+                
+                <div class="stat-metric-block">
+                  <span class="stat-big-val">2+</span>
+                  <span class="stat-sub-txt">YEARS AT I-NET LABS</span>
+                </div>
+                
+                <div class="stat-separator-line"></div>
+                
+                <div class="stat-metric-block">
+                  <span class="stat-big-val">2026</span>
+                  <span class="stat-sub-txt">GDG RUNNER-UP</span>
+                </div>
+                
+                <div class="stat-separator-line"></div>
+                
+                <div class="stat-metric-block">
+                  <span class="stat-big-val">100%</span>
+                  <span class="stat-sub-txt">PRACTICAL FOCUS</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           PROFESSIONAL EXPERIENCE: I-NET SECURE LABS
+           =================================================================== -->
+      <section id="experience" style="padding-top:40px;padding-bottom:40px;background:var(--bg-secondary);border-bottom:1px solid var(--border-color);">
+        <div class="studio-content-wrap">
+          <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:24px;flex-wrap:wrap;gap:16px;">
+            <div>
+              <span class="section-editorial-tag">// INDUSTRY EXPERIENCE</span>
+              <h2 class="section-editorial-title" style="font-size:2.2rem;">I - NET SECURE LABS PRIVATE LIMITED</h2>
+            </div>
+            <div style="font-family:var(--font-mono);font-size:0.85rem;color:var(--accent);font-weight:700;">
+              JULY 2024 – JULY 2026 (2 YEARS 1 MONTH) • CHENNAI, INDIA
+            </div>
+          </div>
+
+          <div class="experience-card interactive-tilt-card" data-tilt="true" style="background:var(--bg-card);border:1px solid var(--border-color);padding:28px;position:relative;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;flex-wrap:wrap;gap:10px;">
+              <h3 style="font-family:var(--font-display);font-size:1.35rem;font-weight:900;text-transform:uppercase;">
+                JUNIOR DATA ANALYST
+              </h3>
+              <span style="font-family:var(--font-mono);font-size:0.75rem;padding:4px 10px;background:rgba(255,42,26,0.1);color:var(--accent);font-weight:700;">
+                ACTIVE INDUSTRY ROLE
+              </span>
+            </div>
+            <p style="font-size:0.98rem;color:var(--text-secondary);line-height:1.7;margin-bottom:18px;">
+              Spearheading database querying, security telemetric analytics, and operational reporting pipelines. Driving data-backed intelligence with SQL and Power BI dashboards, validating analytical metrics, and collaborating with engineering teams to eliminate security bottleneck latencies.
+            </p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <span class="skill-tag-chip">Data Analytics</span>
+              <span class="skill-tag-chip">SQL Query Optimization</span>
+              <span class="skill-tag-chip">Power BI Dashboards</span>
+              <span class="skill-tag-chip">Security Telemetry</span>
+              <span class="skill-tag-chip">Creative Problem Solving</span>
+            </div>
+            <div class="card-spotlight"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           BOTTOM FEATURED WORK HORIZONTAL STRIP (3D FLIP CARDS)
+           =================================================================== -->
+      <section id="work" class="featured-strip-section" style="padding-top:30px;">
+        <div class="studio-content-wrap">
+          <!-- Header Bar -->
+          <div class="strip-header-bar">
+            <span class="strip-tag-left">// FEATURED PROJECTS • 3D INTERACTIVE CARDS</span>
+            <div style="font-family:var(--font-mono);font-size:0.75rem;color:var(--text-muted);display:flex;align-items:center;gap:6px;">
+              <span style="color:var(--accent);">●</span> HOVER OR CLICK TO INSPECT ARCHITECTURE
+            </div>
+          </div>
+
+          <!-- 2 Real Projects Grid with 3D Flip Card Architecture -->
+          <div class="strip-cards-grid strip-cards-2col">
+
+            <!-- Card 01: FINORA -->
+            <div class="strip-project-card interactive-tilt-card" data-project-id="proj-1" data-tilt="true">
+              <div class="strip-card-inner">
+                <!-- Front Face -->
+                <div class="strip-card-front">
+                  <div class="strip-card-top">
+                    <div class="strip-card-meta">
+                      <span class="strip-card-num">01 // PRODUCTION WEB APP</span>
+                      <h3 class="strip-card-title">FINORA</h3>
+                      <span class="strip-card-sub">React • Firebase • Firestore</span>
+                    </div>
+                    <span class="strip-card-arrow">&#8594;</span>
+                  </div>
+                  <div class="strip-media-frame">
+                    <svg viewBox="0 0 200 140" class="strip-media-img" aria-label="Finora Dashboard Mockup">
+                      <rect width="200" height="140" fill="#0a0a14" />
+                      <rect x="14" y="18" width="172" height="104" rx="6" fill="#12122a" stroke="#1e1e4a" stroke-width="1"/>
+                      <rect x="14" y="18" width="172" height="22" rx="6" fill="#1a1a3a" />
+                      <circle cx="27" cy="29" r="5" fill="#ff2414" opacity="0.9"/>
+                      <text x="38" y="33" fill="#ffffff" font-family="sans-serif" font-weight="900" font-size="8" letter-spacing="1">FINORA</text>
+                      <text x="162" y="33" fill="#aaaaff" font-family="sans-serif" font-size="6">LIVE SYNC</text>
+                      <rect x="22" y="46" width="76" height="40" rx="4" fill="#ff2414" opacity="0.9"/>
+                      <text x="60" y="62" fill="#ffffff" font-family="sans-serif" font-size="6" font-weight="800" text-anchor="middle">TOTAL BALANCE</text>
+                      <text x="60" y="78" fill="#ffffff" font-family="sans-serif" font-weight="900" font-size="11" text-anchor="middle">₹ 48,290</text>
+                      <rect x="108" y="86" width="10" height="14" rx="2" fill="#ff2414" opacity="0.7"/>
+                      <rect x="122" y="78" width="10" height="22" rx="2" fill="#ff2414" opacity="0.9"/>
+                      <rect x="136" y="70" width="10" height="30" rx="2" fill="#ff2414"/>
+                      <rect x="150" y="80" width="10" height="20" rx="2" fill="#ff2414" opacity="0.6"/>
+                      <text x="135" y="62" fill="#aaaacc" font-family="sans-serif" font-size="5" text-anchor="middle">MONTHLY SPEND</text>
+                      <rect x="22" y="96" width="76" height="6" rx="2" fill="#1e1e4a"/>
+                      <rect x="22" y="106" width="50" height="6" rx="2" fill="#1e1e4a"/>
+                    </svg>
+                    <div class="media-red-accent-1"></div>
+                  </div>
+                  <div class="card-spotlight"></div>
+                </div>
+
+                <!-- Back Face (Revealed on Hover / Flip) -->
+                <div class="strip-card-back">
+                  <span class="card-back-num">01 // ARCHITECTURAL INTEL</span>
+                  <h4 class="card-back-title">FINORA ARCHITECTURE</h4>
+                  <p class="card-back-desc">
+                    Full-stack personal finance engine built with React and Firebase Firestore. Enables multi-user real-time balance tracking, category budgeting, and monthly spending analytics with encrypted cloud persistence.
+                  </p>
+                  <div class="card-back-stack">
+                    <span class="card-back-tag">React.js</span>
+                    <span class="card-back-tag">Firestore</span>
+                    <span class="card-back-tag">Auth</span>
+                    <span class="card-back-tag">Realtime DB</span>
+                  </div>
+                  <div class="card-back-cta">
+                    CLICK TO INSPECT FULL CASE STUDY →
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 02: PGPILOTS -->
+            <div class="strip-project-card interactive-tilt-card" data-project-id="proj-2" data-tilt="true">
+              <div class="strip-card-inner">
+                <!-- Front Face -->
+                <div class="strip-card-front">
+                  <div class="strip-card-top">
+                    <div class="strip-card-meta">
+                      <span class="strip-card-num">02 // WEB PLATFORM</span>
+                      <h3 class="strip-card-title">PGPILOTS</h3>
+                      <span class="strip-card-sub">React • Firebase</span>
+                    </div>
+                    <span class="strip-card-arrow">&#8594;</span>
+                  </div>
+                  <div class="strip-media-frame">
+                    <svg viewBox="0 0 200 140" class="strip-media-img" aria-label="PGPilots Platform Mockup">
+                      <rect width="200" height="140" fill="#f5f5f0" />
+                      <line x1="0" y1="35" x2="200" y2="35" stroke="#e0e0da" stroke-width="1"/>
+                      <line x1="0" y1="70" x2="200" y2="70" stroke="#e0e0da" stroke-width="1"/>
+                      <line x1="0" y1="105" x2="200" y2="105" stroke="#e0e0da" stroke-width="1"/>
+                      <line x1="50" y1="0" x2="50" y2="140" stroke="#e0e0da" stroke-width="1"/>
+                      <line x1="100" y1="0" x2="100" y2="140" stroke="#e0e0da" stroke-width="1"/>
+                      <line x1="150" y1="0" x2="150" y2="140" stroke="#e0e0da" stroke-width="1"/>
+                      <rect x="12" y="12" width="80" height="52" rx="4" fill="#ffffff" stroke="#e0e0da" stroke-width="1"/>
+                      <rect x="12" y="12" width="80" height="16" rx="4" fill="#0a0a0a"/>
+                      <text x="52" y="23" fill="#ffffff" font-family="sans-serif" font-weight="900" font-size="7" text-anchor="middle" letter-spacing="1">PGPILOTS</text>
+                      <text x="52" y="38" fill="#333333" font-family="sans-serif" font-size="6" font-weight="700" text-anchor="middle">Velachery, Chennai</text>
+                      <text x="52" y="48" fill="#888888" font-family="sans-serif" font-size="5" text-anchor="middle">2BHK - AC - WiFi</text>
+                      <text x="52" y="58" fill="#ff2414" font-family="sans-serif" font-weight="900" font-size="8" text-anchor="middle">₹ 7,500 / mo</text>
+                      <rect x="108" y="12" width="80" height="52" rx="4" fill="#ffffff" stroke="#e0e0da" stroke-width="1"/>
+                      <rect x="108" y="12" width="80" height="16" rx="4" fill="#ff2414"/>
+                      <text x="148" y="23" fill="#ffffff" font-family="sans-serif" font-size="6" font-weight="800" text-anchor="middle">TOP RATED 4.8</text>
+                      <text x="148" y="38" fill="#333333" font-family="sans-serif" font-size="6" font-weight="700" text-anchor="middle">T. Nagar, Chennai</text>
+                      <text x="148" y="48" fill="#888888" font-family="sans-serif" font-size="5" text-anchor="middle">1BHK - Meals - Gym</text>
+                      <text x="148" y="58" fill="#ff2414" font-family="sans-serif" font-weight="900" font-size="8" text-anchor="middle">₹ 9,200 / mo</text>
+                      <rect x="12" y="74" width="176" height="20" rx="10" fill="#ffffff" stroke="#0a0a0a" stroke-width="1.5"/>
+                      <text x="100" y="87" fill="#888888" font-family="sans-serif" font-size="6" text-anchor="middle">Search PG rooms in Chennai...</text>
+                      <circle cx="62" cy="112" r="6" fill="#ff2414"/>
+                      <text x="62" y="115" fill="#ffffff" font-family="sans-serif" font-size="6" font-weight="800" text-anchor="middle">P</text>
+                      <circle cx="140" cy="118" r="6" fill="#0a0a0a"/>
+                      <text x="140" y="121" fill="#ffffff" font-family="sans-serif" font-size="6" font-weight="800" text-anchor="middle">P</text>
+                      <circle cx="100" cy="108" r="6" fill="#ff2414" opacity="0.7"/>
+                      <text x="100" y="111" fill="#ffffff" font-family="sans-serif" font-size="6" font-weight="800" text-anchor="middle">P</text>
+                    </svg>
+                    <div class="media-red-accent-2"></div>
+                  </div>
+                  <div class="card-spotlight"></div>
+                </div>
+
+                <!-- Back Face (Revealed on Hover / Flip) -->
+                <div class="strip-card-back">
+                  <span class="card-back-num">02 // ARCHITECTURAL INTEL</span>
+                  <h4 class="card-back-title">PGPILOTS ARCHITECTURE</h4>
+                  <p class="card-back-desc">
+                    Specialized discovery engine for verified student and professional accommodations across Chennai. Features live room inventory, map-based filtering (AC, meals, WiFi), and direct owner contact conduits.
+                  </p>
+                  <div class="card-back-stack">
+                    <span class="card-back-tag">React</span>
+                    <span class="card-back-tag">Firebase</span>
+                    <span class="card-back-tag">GeoFilters</span>
+                    <span class="card-back-tag">UI/UX</span>
+                  </div>
+                  <div class="card-back-cta">
+                    CLICK TO INSPECT FULL CASE STUDY →
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           2. ABOUT ME SECTION (ANBU'S EXACT LINKEDIN SUMMARY & JOURNEY)
+           =================================================================== -->
+      <section id="about">
+        <div class="studio-content-wrap">
+          <div class="section-editorial-header">
+            <div>
+              <span class="section-editorial-tag">// 02. LINKEDIN PROFILE & MANIFESTO</span>
+              <h2 class="section-editorial-title">ABOUT ANBUSELVAN J.</h2>
+            </div>
+            <p class="section-editorial-sub">
+              Technology enthusiast passionate about software development, data analytics, and building real-world solutions.
+            </p>
+          </div>
+
+          <div class="about-magazine-grid">
+            <div class="about-manifesto-box">
+              <h3 class="manifesto-lead">
+                "SKILLS, PRACTICAL EXPERIENCE, AND CONTINUOUS LEARNING MATTER MORE THAN THE BRANCH OF STUDY."
+              </h3>
+              <p class="manifesto-p">
+                I am a technology enthusiast passionate about <strong>software development</strong>, <strong>data analytics</strong>, and building real-world solutions. Although I am pursuing my B.Tech in Rubber and Plastic Technology at prestigious <strong>MIT Chennai</strong>, my intense interest in technology has motivated me to explore software development and the IT industry.
+              </p>
+              <p class="manifesto-p">
+                I am continuously learning technologies like <strong>React, JavaScript, Firebase, SQL, and Power BI</strong> while working on practical projects. My goal is to build innovative products, solve real-world problems, and grow as a versatile software developer and data analyst. I am eager to connect with developers, learn from industry professionals, and explore high-impact opportunities in the IT industry.
+              </p>
+
+              <div class="about-pillars-grid">
+                <div class="pillar-editorial-card interactive-tilt-card" data-tilt="true">
+                  <div class="pillar-num">01 // PASSION</div>
+                  <h4>SOFTWARE & DATA</h4>
+                  <p>Building real-world products with React, JavaScript, Firebase, SQL, and Power BI.</p>
+                  <div class="card-spotlight"></div>
+                </div>
+                <div class="pillar-editorial-card interactive-tilt-card" data-tilt="true">
+                  <div class="pillar-num">02 // MINDSET</div>
+                  <h4>CREATIVE PROBLEM SOLVING</h4>
+                  <p>First-principles analytical thinking to engineer elegant solutions to complex challenges.</p>
+                  <div class="card-spotlight"></div>
+                </div>
+                <div class="pillar-editorial-card interactive-tilt-card" data-tilt="true">
+                  <div class="pillar-num">03 // PROVEN EXPERIENCE</div>
+                  <h4>JUNIOR DATA ANALYST</h4>
+                  <p>2+ years hands-on analytical execution at I - Net Secure Labs Private Limited.</p>
+                  <div class="card-spotlight"></div>
+                </div>
+                <div class="pillar-editorial-card interactive-tilt-card" data-tilt="true">
+                  <div class="pillar-num">04 // ACADEMIC PEDIGREE</div>
+                  <h4>MIT CHENNAI</h4>
+                  <p>Madras Institute of Technology B.Tech student with prior Diploma distinction from VSVN Polytechnic.</p>
+                  <div class="card-spotlight"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Education Timeline & Career Vision -->
+            <div class="about-side-column">
+              <div class="career-vision-box interactive-tilt-card" data-tilt="true">
+                <h3>ACADEMIC PEDIGREE</h3>
+                <div style="margin-bottom:18px;">
+                  <div style="font-family:var(--font-mono);font-size:0.75rem;color:var(--accent);font-weight:700;">JULY 2026 – JULY 2029</div>
+                  <h4 style="font-family:var(--font-display);font-size:1.1rem;color:#fff;margin-top:2px;">MADRAS INSTITUTE OF TECHNOLOGY</h4>
+                  <p style="font-size:0.85rem;color:#aaa;margin-top:2px;">Bachelor of Technology, Rubber & Plastics Technology • MIT Chennai</p>
+                </div>
+                <div>
+                  <div style="font-family:var(--font-mono);font-size:0.75rem;color:var(--accent);font-weight:700;">JULY 2021 – MAY 2024</div>
+                  <h4 style="font-family:var(--font-display);font-size:1.1rem;color:#fff;margin-top:2px;">VSVN POLYTECHNIC COLLEGE VIRUDHUNAGAR</h4>
+                  <p style="font-size:0.85rem;color:#aaa;margin-top:2px;">Diploma, Plastic Technology • Distinction</p>
+                </div>
+                <div class="card-spotlight"></div>
+              </div>
+
+              <div class="stepper-timeline">
+                <h4 class="stepper-header">PROFESSIONAL HIGHLIGHTS</h4>
+                <div class="stepper-item">
+                  <span class="stepper-badge">HONOR</span>
+                  <div class="stepper-info">
+                    <h5>GDG BuildSprint 2026 – Runner-Up</h5>
+                    <p>Recognized for outstanding technical innovation and execution by Google Developer Groups.</p>
+                  </div>
+                </div>
+                <div class="stepper-item">
+                  <span class="stepper-badge">AI HACK</span>
+                  <div class="stepper-info">
+                    <h5>Paytm Build for India AI Hackathon</h5>
+                    <p>Qualified & participated in prestigious Delhi and Bengaluru Edition hackathons.</p>
+                  </div>
+                </div>
+                <div class="stepper-item">
+                  <span class="stepper-badge">AI CERT</span>
+                  <div class="stepper-info">
+                    <h5>Claude Code in Action</h5>
+                    <p>Certified in advanced agentic coding, prompt engineering, and autonomous software workflows.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           3. SKILLS (ANBU'S EXACT TECH STACK FROM LINKEDIN)
+           =================================================================== -->
+      <section id="skills">
+        <div class="studio-content-wrap">
+          <div class="section-editorial-header">
+            <div>
+              <span class="section-editorial-tag">// 03. CORE TECHNICAL COMPETENCIES</span>
+              <h2 class="section-editorial-title">SKILLS & TECHNOLOGIES</h2>
+            </div>
+            <p class="section-editorial-sub">
+              Hands-on mastery across software development, data querying, and creative problem solving.
+            </p>
+          </div>
+
+          <div class="skills-cards-grid">
+            <div class="skill-editorial-card interactive-tilt-card" data-tilt="true">
+              <div class="skill-top-strip">
+                <span class="skill-title-txt">SQL & DATABASE MANAGEMENT</span>
+                <span class="skill-pct-mono">95%</span>
+              </div>
+              <div class="skill-track-bar"><div class="skill-fill-bar" style="width:95%"></div></div>
+              <div class="skill-tags-strip">
+                <span class="skill-tag-chip">Queries</span>
+                <span class="skill-tag-chip">Data Modeling</span>
+                <span class="skill-tag-chip">Optimization</span>
+                <span class="skill-tag-chip">PostgreSQL / MySQL</span>
+              </div>
+              <div class="card-spotlight"></div>
+            </div>
+
+            <div class="skill-editorial-card interactive-tilt-card" data-tilt="true">
+              <div class="skill-top-strip">
+                <span class="skill-title-txt">POWER BI & DATA ANALYTICS</span>
+                <span class="skill-pct-mono">92%</span>
+              </div>
+              <div class="skill-track-bar"><div class="skill-fill-bar" style="width:92%"></div></div>
+              <div class="skill-tags-strip">
+                <span class="skill-tag-chip">DAX Measures</span>
+                <span class="skill-tag-chip">KPI Dashboards</span>
+                <span class="skill-tag-chip">Visual Reports</span>
+                <span class="skill-tag-chip">Data Cleaning</span>
+              </div>
+              <div class="card-spotlight"></div>
+            </div>
+
+            <div class="skill-editorial-card interactive-tilt-card" data-tilt="true">
+              <div class="skill-top-strip">
+                <span class="skill-title-txt">REACT & JAVASCRIPT</span>
+                <span class="skill-pct-mono">88%</span>
+              </div>
+              <div class="skill-track-bar"><div class="skill-fill-bar" style="width:88%"></div></div>
+              <div class="skill-tags-strip">
+                <span class="skill-tag-chip">React.js</span>
+                <span class="skill-tag-chip">ES6+ JavaScript</span>
+                <span class="skill-tag-chip">State Management</span>
+                <span class="skill-tag-chip">Responsive UI</span>
+              </div>
+              <div class="card-spotlight"></div>
+            </div>
+
+            <div class="skill-editorial-card interactive-tilt-card" data-tilt="true">
+              <div class="skill-top-strip">
+                <span class="skill-title-txt">FIREBASE & CLOUD BACKEND</span>
+                <span class="skill-pct-mono">85%</span>
+              </div>
+              <div class="skill-track-bar"><div class="skill-fill-bar" style="width:85%"></div></div>
+              <div class="skill-tags-strip">
+                <span class="skill-tag-chip">Firestore</span>
+                <span class="skill-tag-chip">Authentication</span>
+                <span class="skill-tag-chip">Realtime DB</span>
+                <span class="skill-tag-chip">Hosting</span>
+              </div>
+              <div class="card-spotlight"></div>
+            </div>
+
+            <div class="skill-editorial-card interactive-tilt-card" data-tilt="true">
+              <div class="skill-top-strip">
+                <span class="skill-title-txt">CREATIVE PROBLEM SOLVING</span>
+                <span class="skill-pct-mono">96%</span>
+              </div>
+              <div class="skill-track-bar"><div class="skill-fill-bar" style="width:96%"></div></div>
+              <div class="skill-tags-strip">
+                <span class="skill-tag-chip">Root-Cause Analysis</span>
+                <span class="skill-tag-chip">Algorithmic Thinking</span>
+                <span class="skill-tag-chip">Logic Optimization</span>
+              </div>
+              <div class="card-spotlight"></div>
+            </div>
+
+            <div class="skill-editorial-card interactive-tilt-card" data-tilt="true">
+              <div class="skill-top-strip">
+                <span class="skill-title-txt">SOFTWARE DEVELOPMENT</span>
+                <span class="skill-pct-mono">89%</span>
+              </div>
+              <div class="skill-track-bar"><div class="skill-fill-bar" style="width:89%"></div></div>
+              <div class="skill-tags-strip">
+                <span class="skill-tag-chip">Git / GitHub</span>
+                <span class="skill-tag-chip">REST APIs</span>
+                <span class="skill-tag-chip">Full-Stack Prototyping</span>
+              </div>
+              <div class="card-spotlight"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           4. SPECIAL FEATURE: INTERACTIVE SQL ANALYTICS SANDBOX (SPL FEATURE)
+           =================================================================== -->
+      <section id="sql-lab" class="sql-sandbox-section">
+        <div class="studio-content-wrap">
+          <div class="section-editorial-header">
+            <div>
+              <span class="section-editorial-tag">// 04. LIVE SQL QUERY WORKBENCH (SPECIAL FEATURE)</span>
+              <h2 class="section-editorial-title">INTERACTIVE DATA SANDBOX</h2>
+            </div>
+            <p class="section-editorial-sub">
+              Execute live analytical queries designed by Anbuselvan J against enterprise datasets. Test logic, review output tables, and inspect SQL optimizations.
+            </p>
+          </div>
+
+          <div class="sql-workbench-card interactive-tilt-card" data-tilt="true">
+            <!-- Workbench Control Bar -->
+            <div class="sql-workbench-header">
+              <div class="sql-presets-nav">
+                <span class="sql-label-preset">SELECT QUERY:</span>
+                <button class="btn-sql-pick active" data-query-id="0">
+                  <span class="sql-dot-status"></span>01. Sales Cohort Retention
+                </button>
+                <button class="btn-sql-pick" data-query-id="1">
+                  <span class="sql-dot-status"></span>02. Top Gross Profit Matrix
+                </button>
+                <button class="btn-sql-pick" data-query-id="2">
+                  <span class="sql-dot-status"></span>03. Security Anomaly Diagnostic
+                </button>
+              </div>
+
+              <div class="sql-workbench-actions">
+                <span id="sql-execution-stat" class="sql-stat-pill">Ready to execute</span>
+                <button class="btn-sql-execute" id="btn-run-sql">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                  </svg>
+                  <span>RUN QUERY</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Code Editor Frame -->
+            <div class="sql-terminal-body">
+              <div class="sql-editor-pane">
+                <div class="sql-pane-title">
+                  <span>SQL QUERY EDITOR</span>
+                  <span class="sql-syntax-tag">PostgreSQL 16.2</span>
+                </div>
+                <pre id="sql-display-code"><code class="language-sql">SELECT 
+    cohort_month,
+    COUNT(DISTINCT customer_id) AS total_customers,
+    ROUND(SUM(CASE WHEN month_offset = 1 THEN 1 ELSE 0 END) * 100.0 / COUNT(DISTINCT customer_id), 2) AS m1_retention_pct,
+    ROUND(SUM(revenue), 2) AS total_cohort_revenue
+FROM sales_cohorts
+GROUP BY cohort_month
+ORDER BY cohort_month DESC;</code></pre>
+              </div>
+
+              <!-- Output Table Pane -->
+              <div class="sql-output-pane">
+                <div class="sql-pane-title">
+                  <span>QUERY EXECUTION RESULTS</span>
+                  <span id="sql-row-count-badge" class="sql-syntax-tag">4 ROWS RETURNED</span>
+                </div>
+                <div class="sql-table-wrapper">
+                  <table class="sql-table-output" id="sql-display-table">
+                    <thead>
+                      <tr>
+                        <th>Cohort Month</th>
+                        <th>Total Customers</th>
+                        <th>M+1 Retention %</th>
+                        <th>Total Cohort Revenue ($)</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>2024-01</td>
+                        <td>1,420</td>
+                        <td>68.40%</td>
+                        <td>$148,290.00</td>
+                      </tr>
+                      <tr>
+                        <td>2024-02</td>
+                        <td>1,580</td>
+                        <td>71.20%</td>
+                        <td>$169,450.50</td>
+                      </tr>
+                      <tr>
+                        <td>2024-03</td>
+                        <td>1,890</td>
+                        <td>74.50%</td>
+                        <td>$204,110.00</td>
+                      </tr>
+                      <tr>
+                        <td>2024-04</td>
+                        <td>2,150</td>
+                        <td>76.80%</td>
+                        <td>$238,900.25</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+            <div class="card-spotlight"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           INTERACTIVE CALLOUT: DATA DETECTIVE CHALLENGE
+           =================================================================== -->
+      <div class="studio-content-wrap">
+        <div class="detective-banner-callout interactive-tilt-card" data-tilt="true">
+          <div>
+            <div class="detective-banner-badge">🎮 LIVE ANALYTICS PUZZLE // SEPARATE LAB</div>
+            <h3 class="detective-banner-title">ARE YOU READY FOR THE DATA DETECTIVE CHALLENGE?</h3>
+            <p class="detective-banner-desc">
+              Inspect real-world telemetry anomalies from Anbuselvan’s analytics lab, diagnose the variance, and unlock confidential achievements!
+            </p>
+          </div>
+          <button class="btn-detective" id="btn-banner-detective">
+            ENTER DATA DETECTIVE LAB
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+          <div class="card-spotlight"></div>
+        </div>
+      </div>
+
+      <!-- ===================================================================
+           5. HONORS & CERTIFICATIONS (EXACT LINKEDIN MATCH - CLEAN ICONS)
+           =================================================================== -->
+      <section id="achievements">
+        <div class="studio-content-wrap">
+          <div class="section-editorial-header">
+            <div>
+              <span class="section-editorial-tag">// 05. LINKEDIN HONORS & CERTIFICATIONS</span>
+              <h2 class="section-editorial-title">VERIFIED RECOGNITION</h2>
+            </div>
+            <p class="section-editorial-sub">
+              Competitive honors, hackathon achievements, and verified AI certifications.
+            </p>
+          </div>
+
+          <div class="achievements-editorial-grid">
+            <!-- 01: GDG BuildSprint 2026 -->
+            <div class="achievement-stamp-card interactive-tilt-card" data-tilt="true">
+              <div class="achievement-icon-stamp" aria-label="Runner Up Medal">🥈</div>
+              <div>
+                <div class="achievement-issuer-tag">GOOGLE DEVELOPER GROUPS</div>
+                <h4 class="achievement-title-bold">GDG BuildSprint 2026 – Runner-Up</h4>
+                <p class="achievement-desc-p">Secured Runner-Up recognition in national GDG BuildSprint 2026 for building innovative, production-grade applications.</p>
+                <span class="achievement-badge-pill">✓ Runner-Up Award • 2026</span>
+              </div>
+              <div class="card-spotlight"></div>
+            </div>
+
+            <!-- 02: Paytm Hackathon -->
+            <div class="achievement-stamp-card interactive-tilt-card" data-tilt="true">
+              <div class="achievement-icon-stamp" aria-label="Hackathon Lightning">⚡</div>
+              <div>
+                <div class="achievement-issuer-tag">PAYTM HACKATHON</div>
+                <h4 class="achievement-title-bold">Paytm Build for India AI Hackathon</h4>
+                <p class="achievement-desc-p">Selected and participated in the Delhi & Bengaluru Editions, developing real-world AI and data products.</p>
+                <span class="achievement-badge-pill">✓ Hackathon Finalist</span>
+              </div>
+              <div class="card-spotlight"></div>
+            </div>
+
+            <!-- 03: Claude Code Certified -->
+            <div class="achievement-stamp-card interactive-tilt-card" data-tilt="true">
+              <div class="achievement-icon-stamp" aria-label="AI Certified Robot">🤖</div>
+              <div>
+                <div class="achievement-issuer-tag">ANTHROPIC CERTIFIED</div>
+                <h4 class="achievement-title-bold">Claude Code in Action</h4>
+                <p class="achievement-desc-p">Verified certification demonstrating practical mastery of autonomous coding agent workflows and AI software engineering.</p>
+                <span class="achievement-badge-pill">✓ Verified Credential</span>
+              </div>
+              <div class="card-spotlight"></div>
+            </div>
+
+            <!-- 04: I-Net Secure Labs Track -->
+            <div class="achievement-stamp-card interactive-tilt-card" data-tilt="true">
+              <div class="achievement-icon-stamp" aria-label="Enterprise Office">🏢</div>
+              <div>
+                <div class="achievement-issuer-tag">I - NET SECURE LABS</div>
+                <h4 class="achievement-title-bold">Junior Data Analyst Professional Track</h4>
+                <p class="achievement-desc-p">2+ years of verified professional tenure handling enterprise data pipelines, SQL, and Power BI dashboards in Chennai.</p>
+                <span class="achievement-badge-pill">✓ 2 Years 1 Month Active</span>
+              </div>
+              <div class="card-spotlight"></div>
+            </div>
+
+            <!-- 05: MIT Chennai B.Tech -->
+            <div class="achievement-stamp-card interactive-tilt-card" data-tilt="true">
+              <div class="achievement-icon-stamp" aria-label="MIT Chennai Graduation">🎓</div>
+              <div>
+                <div class="achievement-issuer-tag">MIT CHENNAI</div>
+                <h4 class="achievement-title-bold">Madras Institute of Technology B.Tech</h4>
+                <p class="achievement-desc-p">Pursuing B.Tech at one of India's premier engineering institutions, passionately mastering software & data systems.</p>
+                <span class="achievement-badge-pill">✓ Batch 2026 – 2029</span>
+              </div>
+              <div class="card-spotlight"></div>
+            </div>
+
+            <!-- 06: VSVN Polytechnic Distinction -->
+            <div class="achievement-stamp-card interactive-tilt-card" data-tilt="true">
+              <div class="achievement-icon-stamp" aria-label="Diploma Distinction Scroll">📜</div>
+              <div>
+                <div class="achievement-issuer-tag">VSVN POLYTECHNIC</div>
+                <h4 class="achievement-title-bold">Diploma in Plastic Technology - Distinction</h4>
+                <p class="achievement-desc-p">Graduated with top academic standing from VSVN Polytechnic College Virudhunagar, laying strong foundations in engineering logic.</p>
+                <span class="achievement-badge-pill">✓ Distinction • 2021-2024</span>
+              </div>
+              <div class="card-spotlight"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           6. CONTACT (EXACT LINKEDIN CONTACT DETAILS)
+           =================================================================== -->
+      <section id="contact">
+        <div class="studio-content-wrap">
+          <div class="section-editorial-header">
+            <div>
+              <span class="section-editorial-tag">// 06. DIRECT TRANSMISSION</span>
+              <h2 class="section-editorial-title">CONNECT WITH ANBUSELVAN</h2>
+            </div>
+            <p class="section-editorial-sub">
+              Eager to connect with developers, learn from industry professionals, and explore opportunities in the IT industry.
+            </p>
+          </div>
+
+          <div class="contact-editorial-grid">
+            <!-- Left: Real Contact Info -->
+            <div class="contact-meta-col">
+              <h3>DIRECT CONTACT CHANNELS</h3>
+              <p class="contact-meta-p">
+                Feel free to reach out directly via email, mobile, or connect through LinkedIn.
+              </p>
+              <div class="contact-links-list">
+                <a href="mailto:janbuselvan2006@gmail.com" class="contact-link-row">
+                  <span class="contact-link-icon">✉</span>
+                  <div>
+                    <div class="contact-link-title">PRIMARY EMAIL</div>
+                    <div class="contact-link-val">janbuselvan2006@gmail.com</div>
+                  </div>
+                </a>
+
+                <a href="tel:+917806841796" class="contact-link-row">
+                  <span class="contact-link-icon">📱</span>
+                  <div>
+                    <div class="contact-link-title">MOBILE PHONE</div>
+                    <div class="contact-link-val">+91 7806841796</div>
+                  </div>
+                </a>
+
+                <a href="https://www.linkedin.com/in/anbuselvanj" target="_blank" rel="noreferrer" class="contact-link-row">
+                  <span class="contact-link-icon">🔗</span>
+                  <div>
+                    <div class="contact-link-title">LINKEDIN PROFILE</div>
+                    <div class="contact-link-val">linkedin.com/in/anbuselvanj</div>
+                  </div>
+                </a>
+
+                <div class="contact-link-row" style="cursor:default;">
+                  <span class="contact-link-icon">📍</span>
+                  <div>
+                    <div class="contact-link-title">RESIDENTIAL LOCATION</div>
+                    <div class="contact-link-val">Arumbakkam, Chennai, Tamil Nadu, 600106</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Contact Form -->
+            <div>
+              <form class="studio-form" id="contact-form">
+                <div class="form-field-group">
+                  <label class="form-field-label">YOUR NAME / ORGANIZATION *</label>
+                  <input type="text" required class="form-field-input" placeholder="e.g. Lead Engineer / Recruiter" />
+                </div>
+                <div class="form-field-group">
+                  <label class="form-field-label">YOUR EMAIL ADDRESS *</label>
+                  <input type="email" required class="form-field-input" placeholder="e.g. contact@company.com" />
+                </div>
+                <div class="form-field-group">
+                  <label class="form-field-label">INQUIRY NATURE</label>
+                  <select class="form-field-input">
+                    <option>Software Developer / Data Analyst Opportunity</option>
+                    <option>Internship / Project Collaboration</option>
+                    <option>Industry Mentorship / Connection</option>
+                    <option>General Inquiry</option>
+                  </select>
+                </div>
+                <div class="form-field-group">
+                  <label class="form-field-label">MESSAGE *</label>
+                  <textarea rows="4" required class="form-field-input" placeholder="Tell Anbuselvan about your team, project, or role..."></textarea>
+                </div>
+                <div id="contact-form-feedback" style="display:none;padding:14px;background:#dcfce7;color:#166534;font-weight:700;">
+                  ✓ Transmission received! Anbuselvan J will respond promptly to your email.
+                </div>
+                <button type="submit" class="btn-hero-primary" style="width:100%;">
+                  SEND MESSAGE TO ANBU
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="studio-footer">
+      <div class="studio-content-wrap">
+        <div class="footer-inner-row">
+          <div>
+            <span class="brand-mark">STUDIO <span class="brand-dot"></span> DATAVERSE</span>
+            <p class="footer-copy-txt" style="margin-top:4px;">
+              © 2026 Anbuselvan J. Junior Data Analyst • MIT Chennai.
+            </p>
+          </div>
+          <div class="footer-social-links">
+            <a href="https://www.linkedin.com/in/anbuselvanj" target="_blank" rel="noreferrer" class="footer-social-a">LINKEDIN</a>
+            <a href="mailto:janbuselvan2006@gmail.com" class="footer-social-a">EMAIL</a>
+            <a href="tel:+917806841796" class="footer-social-a">CALL</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Persistent Floating Studio Button for Data Detective Challenge (Repositioned so it never overlaps cards!) -->
+    <div class="detective-float-container">
+      <button class="detective-floating-btn" id="btn-floating-detective" aria-label="Enter Data Detective Lab">
+        <span class="pulse-beacon-dot"></span>
+        <span class="detective-btn-icon">🕵️</span>
+        <span class="detective-btn-text">DATA DETECTIVE LAB</span>
+        <span class="detective-tag-mini">PUZZLE</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ===================================================================
+       COMMAND PALETTE MODAL (SPL FEATURE - CTRL+K)
+       =================================================================== -->
+  <div class="modal-overlay" id="command-palette-modal" style="display:none;" role="dialog" aria-modal="true">
+    <div class="cmd-palette-box">
+      <div class="cmd-palette-header">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="cmd-palette-input" placeholder="Type a command, project, or skill... (Esc to exit)" autocomplete="off" />
+        <button class="cmd-close-btn" id="cmd-palette-close">&times;</button>
+      </div>
+      <div class="cmd-palette-body">
+        <div class="cmd-group-label">QUICK NAVIGATION</div>
+        <div class="cmd-item" data-action="nav" data-target="#home">
+          <span class="cmd-item-icon">🏠</span>
+          <span class="cmd-item-title">Home // Editorial Intro</span>
+          <span class="cmd-key-hint">Jump</span>
+        </div>
+        <div class="cmd-item" data-action="nav" data-target="#experience">
+          <span class="cmd-item-icon">🏢</span>
+          <span class="cmd-item-title">Experience // I-Net Secure Labs (2+ Yrs)</span>
+          <span class="cmd-key-hint">Jump</span>
+        </div>
+        <div class="cmd-item" data-action="nav" data-target="#work">
+          <span class="cmd-item-icon">💼</span>
+          <span class="cmd-item-title">Work // Finora & PGPilots</span>
+          <span class="cmd-key-hint">Jump</span>
+        </div>
+        <div class="cmd-item" data-action="nav" data-target="#sql-lab">
+          <span class="cmd-item-icon">⚡</span>
+          <span class="cmd-item-title">SQL Lab // Live Analytics Workbench</span>
+          <span class="cmd-key-hint">Workbench</span>
+        </div>
+        <div class="cmd-item" data-action="nav" data-target="#achievements">
+          <span class="cmd-item-icon">🏆</span>
+          <span class="cmd-item-title">Honors // GDG BuildSprint, Paytm AI, Claude Certified</span>
+          <span class="cmd-key-hint">Jump</span>
+        </div>
+        <div class="cmd-item" data-action="nav" data-target="#contact">
+          <span class="cmd-item-icon">✉️</span>
+          <span class="cmd-item-title">Contact // Connect with Anbuselvan J</span>
+          <span class="cmd-key-hint">Jump</span>
+        </div>
+
+        <div class="cmd-group-label">INTERACTIVE LABS & THEMES</div>
+        <div class="cmd-item" data-action="detective">
+          <span class="cmd-item-icon">🎮</span>
+          <span class="cmd-item-title">Play Data Detective Challenge</span>
+          <span class="cmd-key-hint">Interactive</span>
+        </div>
+        <div class="cmd-item" data-action="theme" data-theme="red">
+          <span class="cmd-item-icon">🔴</span>
+          <span class="cmd-item-title">Switch Palette: Studio Vermillion</span>
+          <span class="cmd-key-hint">Theme</span>
+        </div>
+        <div class="cmd-item" data-action="theme" data-theme="cyan">
+          <span class="cmd-item-icon">🔵</span>
+          <span class="cmd-item-title">Switch Palette: Cyan Dataverse</span>
+          <span class="cmd-key-hint">Theme</span>
+        </div>
+        <div class="cmd-item" data-action="theme" data-theme="purple">
+          <span class="cmd-item-icon">🟣</span>
+          <span class="cmd-item-title">Switch Palette: Neon Purple</span>
+          <span class="cmd-key-hint">Theme</span>
+        </div>
+        <div class="cmd-item" data-action="dark-toggle">
+          <span class="cmd-item-icon">🌓</span>
+          <span class="cmd-item-title">Toggle Dark / Light Mode</span>
+          <span class="cmd-key-hint">Toggle</span>
+        </div>
+      </div>
+      <div class="cmd-palette-footer">
+        <span>Navigation: <kbd>↑</kbd> <kbd>↓</kbd> to select</span>
+        <span>Execute: <kbd>Enter</kbd></span>
+        <span>Close: <kbd>Esc</kbd></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-overlay" id="project-modal" style="display:none;" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button class="modal-close-btn" id="project-modal-close" aria-label="Close Project Modal">&times;</button>
+      <span class="strip-card-sub" id="modal-proj-category">POWER BI & SQL</span>
+      <h2 class="section-editorial-title" id="modal-proj-title" style="font-size:2rem;margin:8px 0 14px;">PROJECT TITLE</h2>
+      <p id="modal-proj-desc" style="font-size:1rem;color:var(--text-secondary);line-height:1.7;margin-bottom:20px;">Project description...</p>
+      
+      <div style="padding:16px;background:var(--bg-secondary);border-left:4px solid var(--accent);margin-bottom:20px;">
+        <div id="modal-proj-metric" style="font-size:1.4rem;font-weight:900;color:var(--accent);font-family:var(--font-display);">18.4% Latency Reduction</div>
+        <div id="modal-proj-metric-label" style="font-size:0.8rem;color:var(--text-muted);">Validated KPI Improvement</div>
+      </div>
+
+      <div style="display:flex;gap:12px;margin-top:20px;">
+        <a href="https://www.linkedin.com/in/anbuselvanj" target="_blank" rel="noreferrer" class="btn-hero-primary" style="padding:12px 24px;font-size:0.8rem;">
+          CONNECT ON LINKEDIN ↗
+        </a>
+        <button class="btn-studio-black" id="modal-proj-close-btn">CLOSE</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Data Detective Challenge Modal -->
+  <div class="modal-overlay" id="detective-modal" style="display:none;" role="dialog" aria-modal="true">
+    <div class="detective-modal-box">
+      <button class="modal-close-btn" id="detective-modal-close" aria-label="Close Detective Modal">&times;</button>
+      <span class="detective-banner-badge">CASE FILE #104 // I-NET SECURE AUDIT</span>
+      <h2 class="section-editorial-title" style="font-size:2rem;margin:8px 0 16px;">
+        THE MYSTERY OF THE SECURITY LATENCY SPIKE
+      </h2>
+
+      <!-- Table -->
+      <div style="overflow-x:auto;margin:20px 0;border:1px solid var(--border-color);">
+        <table class="sql-table-output" style="color:var(--text-main);background:var(--bg-secondary);">
+          <thead>
+            <tr><th>Telemetry Cluster</th><th>Packets (k/s)</th><th>Throughput</th><th>Error Rate</th><th>Filter Efficiency</th><th>P99 Response</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Cluster-Alpha</td><td>420</td><td>12 Gbps</td><td>0.02%</td><td>98.4%</td><td>18 ms (Optimal)</td></tr>
+            <tr><td>Cluster-Beta</td><td>380</td><td>9 Gbps</td><td>0.04%</td><td>97.8%</td><td>22 ms (Optimal)</td></tr>
+            <tr style="background:rgba(255, 42, 26, 0.12);font-weight:800;"><td>Cluster-Gamma</td><td>890</td><td>24 Gbps</td><td>6.80%</td><td>18.5%</td><td style="color:var(--accent);">2,450 ms (CRITICAL SPIKE)</td></tr>
+            <tr><td>Cluster-Delta</td><td>410</td><td>11 Gbps</td><td>0.01%</td><td>99.1%</td><td>19 ms (Optimal)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Question -->
+      <div style="padding:16px;background:var(--bg-secondary);border-left:4px solid var(--accent);margin:16px 0;">
+        <strong>DIAGNOSTIC QUESTION: </strong>
+        Cluster-Gamma is experiencing critical latency spikes (2,450 ms) and a 6.80% error rate under high packet load. What is the root cause?
+      </div>
+
+      <!-- Options -->
+      <div style="display:flex;flex-direction:column;gap:10px;margin:20px 0;" id="detective-options-list">
+        <button class="detective-opt-btn" data-correct="false" style="padding:14px 18px;text-align:left;border:1px solid var(--border-color);background:var(--bg-card);font-weight:600;cursor:pointer;">
+          <strong>[A]</strong> The physical fiber optic cabling between Chennai and Mumbai has suffered signal degradation.
+        </button>
+        <button class="detective-opt-btn" data-correct="true" style="padding:14px 18px;text-align:left;border:1px solid var(--border-color);background:var(--bg-card);font-weight:600;cursor:pointer;">
+          <strong>[B]</strong> Filter efficiency plummeted to 18.5%, overwhelming the CPU inspection queue with unindexed packet lookups.
+        </button>
+        <button class="detective-opt-btn" data-correct="false" style="padding:14px 18px;text-align:left;border:1px solid var(--border-color);background:var(--bg-card);font-weight:600;cursor:pointer;">
+          <strong>[C]</strong> The incoming packet volume (890 k/s) exceeds the theoretical capacity of the entire regional network grid.
+        </button>
+      </div>
+
+      <div id="detective-feedback-box" style="display:none;padding:14px;margin-bottom:16px;font-weight:700;"></div>
+
+      <div id="detective-intel-reveal" style="display:none;padding:20px;border:2px dashed var(--accent);background:var(--accent-subtle);margin:20px 0;">
+        <div style="color:var(--accent);font-weight:800;font-size:0.8rem;text-transform:uppercase;">
+          📁 GDG BUILDSPRINT 2026 RUNNER-UP INTEL
+        </div>
+        <h4 style="font-size:1.2rem;margin:6px 0;">Anbuselvan's True Innovation Story</h4>
+        <p style="font-size:0.92rem;line-height:1.6;">
+          Anbuselvan J demonstrated this exact analytical instinct when winning <strong>Runner-Up at GDG BuildSprint 2026</strong> and qualifying for the <strong>Paytm Build for India AI Hackathon (Delhi & Bengaluru)</strong>. At I-NET Secure Labs, he routinely audits complex data streams, optimizing indexing and dashboard metrics to empower security engineers with instant answers!
+        </p>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;margin-top:20px;">
+        <button class="btn-hero-primary" id="btn-restart-detective" style="padding:10px 20px;font-size:0.8rem;">RESTART CHALLENGE</button>
+        <button class="btn-studio-black" id="btn-close-detective">EXIT LAB</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Core JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
